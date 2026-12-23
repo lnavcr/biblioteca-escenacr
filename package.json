@@ -1,0 +1,15 @@
+{
+  "name": "biblioteca-comunitaria-escenacr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de Biblioteca Comunitaria EscenaCR (SBCECR). Node.js y SQLite/PostgreSQL sin dependencias externas.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/acceptance.test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "UNLICENSED"
+}

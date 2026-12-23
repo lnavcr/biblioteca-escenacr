@@ -1,0 +1,20 @@
+# Blueprint de Render para SBCECR.
+# Por defecto usa SQLite dentro del servicio gratuito (almacenamiento efímero).
+# Para persistencia, agrega DATABASE_URL en Environment con la URL de tu PostgreSQL.
+services:
+  - type: web
+    name: biblioteca-escenacr
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    healthCheckPath: /login
+    envVars:
+      - key: NODE_VERSION
+        value: 22.13.0
+      - key: NODE_ENV
+        value: production
+      - key: APP_TIMEZONE
+        value: America/Costa_Rica
+      - key: COOKIE_SECURE
+        value: auto

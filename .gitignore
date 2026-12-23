@@ -1,0 +1,14 @@
+# Datos locales y secretos: nunca subir a un repositorio
+.env
+data/*.db
+data/*.db-*
+data/*.sqlite
+data/*.sqlite-*
+*.log
+
+# Artefactos de pruebas y del sistema
+.test-data/
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
